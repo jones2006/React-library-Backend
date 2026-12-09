@@ -15,7 +15,7 @@ const app = express();
 
 const allowedOrigins = [
   "http://localhost:5173",
-  "https://reactlibrary-frontend.vercel.app",
+  "https://react-library-frontend.onrender.com",
 ];
 
 app.use(
